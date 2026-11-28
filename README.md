@@ -168,6 +168,10 @@ npx serve .
 
 [GNU General Public License v3.0](https://choosealicense.com/licenses/gpl-3.0/) — fork it, modify it, deploy your own. Improvements via pull request welcome.
 
+## Support
+
+If this app has been useful to you, you can leave me a tip on [Ko-fi](https://ko-fi.com/jordankrueger).
+
 ---
 
 Built with React, Tailwind, and a single HTML file. No backend. No signup. No nonsense.
